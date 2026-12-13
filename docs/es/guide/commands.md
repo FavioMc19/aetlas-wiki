@@ -21,9 +21,9 @@ Todos los comandos tienen **autocompletado en vivo** para subcomandos, islas ren
 
 | Comando | Descripción | Permiso |
 | :--- | :--- | :--- |
-| `/aetlas island pos1` | Marca la esquina 1 de la selección en tu posición | `aetlas.generate` |
-| `/aetlas island pos2` | Marca la esquina 2 de la selección en tu posición | `aetlas.generate` |
-| `/aetlas island create <nombre> [grilla] [flags...]` | Renderiza una isla 3D (`auto`/`2x2`, `cam=top\|aerial\|iso`, `depth=full\|water\|fixed:6`, `spp=24`, `ppb=8`, `yaw=`, `pitch=`, `world=`, `x1=`..`z2=`) | `aetlas.generate` |
+| `/aetlas island pos1` | Marca la esquina 1 de la selección en tu posición *(opcional si usas WorldEdit/FAWE)* | `aetlas.generate` |
+| `/aetlas island pos2` | Marca la esquina 2 de la selección en tu posición *(opcional si usas WorldEdit/FAWE)* | `aetlas.generate` |
+| `/aetlas island create <nombre> [grilla] [flags...]` | Renderiza una isla 3D usando tu selección de **WorldEdit/FAWE** o de Aetlas (`auto`/`2x2`, `cam=top\|aerial\|iso`, `depth=full\|water\|fixed:6`, `spp=24`, `ppb=8`, `yaw=`, `pitch=`, `world=`, `x1=`..`z2=`) | `aetlas.generate` |
 | `/aetlas island list` | Lista todas las islas 3D renderizadas | `aetlas.admin` |
 | `/aetlas island info <nombre>` | Muestra grilla, mundo, coordenadas cuboid y parámetros de cámara | `aetlas.admin` |
 | `/aetlas island delete <nombre>` | Elimina permanentemente una isla 3D renderizada | `aetlas.admin` |

@@ -63,6 +63,10 @@ Usa `/aetlas pack sync` en cualquier momento para forzar la sincronización con 
 
 ## 2. Hooks Opcionales
 
+### WorldEdit y FastAsyncWorldEdit (FAWE) *(Selección de Islas)*
+
+Se activa automáticamente al detectarse — marca cualquier región con el hacha o comandos de WorldEdit/FAWE (`//wand`, `//pos1`, `//pos2`) y ejecuta `/aetlas island create <nombre>` directamente sin necesidad de usar `/aetlas island pos1` / `pos2`. Aetlas prioriza automáticamente la selección que hayas actualizado más recientemente.
+
 ### FancyWaypoints *(Seguimiento de Ruta)*
 
 Si tienes **FancyWaypoints** instalado, cualquier tecla de waypoint con acción **`MARK`** crea automáticamente un marcador 3D real en el mundo apuntando al destino del waypoint y lo borra cuando el jugador se acerca a menos de `remove-distance` bloques:

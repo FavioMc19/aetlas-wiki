@@ -21,9 +21,9 @@ All commands include full **live Tab Completion** for subcommands, rendered isla
 
 | Command | Description | Permission |
 | :--- | :--- | :--- |
-| `/aetlas island pos1` | Set selection corner 1 at your block position | `aetlas.generate` |
-| `/aetlas island pos2` | Set selection corner 2 at your block position | `aetlas.generate` |
-| `/aetlas island create <name> [grid] [flags...]` | Render a 3D island (`auto`/`2x2`, `cam=top\|aerial\|iso`, `depth=full\|water\|fixed:6`, `spp=24`, `ppb=8`, `yaw=`, `pitch=`, `world=`, `x1=`..`z2=`) | `aetlas.generate` |
+| `/aetlas island pos1` | Set selection corner 1 at your block position *(optional if using WorldEdit/FAWE)* | `aetlas.generate` |
+| `/aetlas island pos2` | Set selection corner 2 at your block position *(optional if using WorldEdit/FAWE)* | `aetlas.generate` |
+| `/aetlas island create <name> [grid] [flags...]` | Render a 3D island using your **WorldEdit/FAWE** or Aetlas `pos1`/`pos2` selection (`auto`/`2x2`, `cam=top\|aerial\|iso`, `depth=full\|water\|fixed:6`, `spp=24`, `ppb=8`, `yaw=`, `pitch=`, `world=`, `x1=`..`z2=`) | `aetlas.generate` |
 | `/aetlas island list` | List all rendered 3D islands | `aetlas.admin` |
 | `/aetlas island info <name>` | Inspect grid size, world, cuboid bounds, and camera settings | `aetlas.admin` |
 | `/aetlas island delete <name>` | Permanently delete a rendered 3D island | `aetlas.admin` |

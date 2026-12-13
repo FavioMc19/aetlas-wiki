@@ -63,6 +63,10 @@ Use `/aetlas pack sync` anytime to force a fresh sync into your external pack pl
 
 ## 2. Optional Plugin Hooks
 
+### WorldEdit & FastAsyncWorldEdit (FAWE) *(Island Selection)*
+
+Automatically detected when installed — mark any cuboid region using your WorldEdit/FAWE wand (`//wand`, `//pos1`, `//pos2`) and run `/aetlas island create <name>` directly without needing `/aetlas island pos1` / `pos2`. Aetlas automatically prioritizes whichever selection (WorldEdit/FAWE or `/aetlas island pos1`/`pos2`) you updated most recently.
+
 ### FancyWaypoints *(Route Tracking)*
 
 When **FancyWaypoints** is installed, any waypoint key bound to **`MARK`** automatically spawns a live in-world FancyWaypoints 3D marker pointing to that waypoint's destination and clears it once the player arrives within `remove-distance` blocks:

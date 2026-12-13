@@ -4,9 +4,9 @@ Crea tu primer mapa flotante 3D multi-isla en 5 minutos: desde seleccionar const
 
 ## Requisitos e Instalación
 
-- **Servidor:** Spigot o Paper **1.21.6+** (probado hasta **26.3**).
+- **Servidor:** Spigot o Paper **26.2 / 26.3** (Java 21+, protocolo de diálogos 1.21.6+).
 - **Java:** Java 21+.
-- **Plugins opcionales:** `PlaceholderAPI`, `FancyWaypoints`, `ItemsAdder`, `Oraxen`, `Nexo`, `CraftEngine`.
+- **Plugins opcionales:** `WorldEdit`, `FastAsyncWorldEdit (FAWE)`, `PlaceholderAPI`, `FancyWaypoints`, `ItemsAdder`, `Oraxen`, `Nexo`, `CraftEngine`.
 
 1. Coloca `Aetlas.jar` en `plugins/` y reinicia el servidor.
 2. En `plugins/Aetlas/config.yml`, configura `language: es` (o `en`) y define `pack.host.public-url` si usas el servidor HTTP integrado (o deja `pack.provider: auto` si ya usas ItemsAdder, Oraxen, Nexo o CraftEngine).
@@ -18,15 +18,13 @@ Crea tu primer mapa flotante 3D multi-isla en 5 minutos: desde seleccionar const
 
 Las islas son renders 3D independientes de zonas reales de tu mundo. Puedes renderizar todas las que necesites (Lobby, Tiendas, Zona de Mobs, Dungeons) y colocarlas en uno o varios canvas.
 
-1. Párate en la **primera esquina** de tu construcción y ejecuta:
+1. Selecciona la zona de tu construcción con **WorldEdit / FAWE** (`//wand`, `//pos1`, `//pos2`) — **o** con los comandos integrados de Aetlas:
    ```text
    /aetlas island pos1
-   ```
-2. Vuela hasta la **esquina opuesta** (abarcando el techo más alto y el piso deseado) y ejecuta:
-   ```text
    /aetlas island pos2
    ```
-3. Renderiza la isla:
+   *(Asegúrate de cubrir desde el techo más alto hasta el bloque inferior deseado. Si usas WorldEdit o FAWE, Aetlas detecta tu selección automáticamente.)*
+2. Renderiza la isla:
    ```text
    /aetlas island create lobby auto cam=top depth=full
    ```

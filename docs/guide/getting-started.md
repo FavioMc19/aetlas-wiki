@@ -4,9 +4,9 @@ Build your first multi-island 3D floating map in 5 minutes — from selecting bu
 
 ## Requirements & Install
 
-- **Server:** Spigot or Paper **1.21.6+** (tested up to **26.3**).
+- **Server:** Spigot or Paper **26.2 / 26.3** (Java 21+, 1.21.6+ dialog protocol).
 - **Java:** Java 21+.
-- **Optional plugins:** `PlaceholderAPI`, `FancyWaypoints`, `ItemsAdder`, `Oraxen`, `Nexo`, `CraftEngine`.
+- **Optional plugins:** `WorldEdit`, `FastAsyncWorldEdit (FAWE)`, `PlaceholderAPI`, `FancyWaypoints`, `ItemsAdder`, `Oraxen`, `Nexo`, `CraftEngine`.
 
 1. Drop `Aetlas.jar` into `plugins/` and restart the server.
 2. In `plugins/Aetlas/config.yml`, set `language: en` (or `es`) and configure `pack.host.public-url` if using the built-in pack host (or leave `pack.provider: auto` if you already use ItemsAdder, Oraxen, Nexo, or CraftEngine).
@@ -18,15 +18,13 @@ Build your first multi-island 3D floating map in 5 minutes — from selecting bu
 
 Islands are standalone 3D renders of real regions in your world. You can render as many islands as you want (Lobby, Shops, Boss Arena, Spawn, Dungeons) and reuse them across any canvas.
 
-1. Stand at the **first corner** of your build and run:
+1. Select the region of your build using **WorldEdit / FAWE** (`//wand`, `//pos1`, `//pos2`) — **or** Aetlas's built-in commands:
    ```text
    /aetlas island pos1
-   ```
-2. Fly to the **opposite corner** (including the highest roof and desired lowest block) and run:
-   ```text
    /aetlas island pos2
    ```
-3. Render the island:
+   *(Make sure the cuboid covers the highest roof and the lowest block you want to render. If you use WorldEdit or FAWE, Aetlas automatically reads your active selection.)*
+2. Render the island:
    ```text
    /aetlas island create lobby auto cam=top depth=full
    ```
