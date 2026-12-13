@@ -37,7 +37,7 @@ Todos los cambios se guardan y se ven en tiempo real sobre el mapa flotante.
 
 ## 2. Pestaña Icono
 
-![Pestaña Icono de Waypoint en Studio](/images/studio-wp-icon.png)
+![Pestaña Icono de Waypoint en Studio](/images/studio-icon.png)
 
 Alterna entre los 3 tipos de icono con los botones superiores (**Item**, **Textura**, **Letra**):
 

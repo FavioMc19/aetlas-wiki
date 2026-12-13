@@ -66,7 +66,7 @@ This creates `plugins/Aetlas/atlases/main.yml` and immediately opens it in **Edi
 
 Inside **Editor Mode** (`/aetlas edit main`):
 
-![Aetlas Live Editor Mode](/images/editor-mode.png)
+![Aetlas Live Editor Mode](/images/live-editor.png)
 
 1. Select **Slot 2 (`Add`)** on the hotbar and **Left-Click** (or press **`F`** → **Add Element**).
 2. Click **Add Island** and choose `shops` from your rendered islands.
@@ -107,7 +107,7 @@ Set your default map in `config.yml` (`atlas.default: main`), then players can o
 - Running `/aetlas open` (or `/mapa` / `/atlas`).
 - Right-clicking the custom map item given via `/aetlas give [player] [canvas]`.
 
-![Aetlas Global View](/images/hero-map.png)
+![Aetlas Global View](/images/atlas-global.png)
 
 ## Next Steps
 

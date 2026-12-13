@@ -3,7 +3,7 @@
 Aetlas renders smooth 3D geometric ground effects and sky beams using transformed packet `TextDisplay` quads — **zero resource pack textures** and **zero particle spam** (optional vanilla particle layers are also available).
 
 <div class="aetlas-grid">
-  <img src="/images/vfx-warp-pulse.png" alt="Default Warp Pulse VFX" />
+  <img src="/images/vfx-pulse.png" alt="Default Warp Pulse VFX" />
   <img src="/images/vfx-arcane.png" alt="Arcane Circle Zero-Pack VFX" />
   <img src="/images/vfx-beam.png" alt="Sky Beam VFX" />
   <img src="/images/vfx-portal.png" alt="Void Portal VFX" />

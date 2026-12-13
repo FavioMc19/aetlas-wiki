@@ -66,7 +66,7 @@ Esto crea `plugins/Aetlas/atlases/main.yml` y te abre directamente el **Modo Edi
 
 Dentro del **Modo Editor** (`/aetlas edit main`):
 
-![Modo Editor en Vivo de Aetlas](/images/editor-mode.png)
+![Modo Editor en Vivo de Aetlas](/images/live-editor.png)
 
 1. Selecciona el **Slot 2 (`Agregar`)** en la barra inferior y haz **Click Izquierdo** (o pulsa **`F`** → **Agregar Elemento**).
 2. Pulsa **Agregar Isla** y elige `tiendas` de tu lista de islas renderizadas.
@@ -107,7 +107,7 @@ Verifica tu canvas por defecto en `config.yml` (`atlas.default: main`). Los juga
 - Ejecutando `/aetlas open` (o `/mapa` / `/atlas`).
 - Haciendo click derecho con el ítem del mapa (`/aetlas give [jugador] [canvas]`).
 
-![Vista Global de Aetlas](/images/hero-map.png)
+![Vista Global de Aetlas](/images/atlas-global.png)
 
 ## Siguientes Pasos
 

@@ -2,7 +2,7 @@
 
 Cada waypoint puede ejecutar hasta **6 acciones completamente independientes** — una por cada tecla — configuradas visualmente en **Studio del Waypoint → Teclas**.
 
-![Pestaña Teclas y Acciones del Waypoint en Studio](/images/studio-wp-keys.png)
+![Pestaña Teclas y Acciones del Waypoint en Studio](/images/studio-actions.png)
 
 ---
 

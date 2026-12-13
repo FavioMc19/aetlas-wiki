@@ -3,7 +3,7 @@
 Aetlas genera círculos geométricos, estrellas, runas y rayos al cielo usando únicamente entidades `TextDisplay` transformadas por paquetes — **sin texturas de resource pack** y **sin spam de partículas** (también permite capas opcionales de partículas vanilla si las deseas).
 
 <div class="aetlas-grid">
-  <img src="/images/vfx-warp-pulse.png" alt="VFX Warp Pulse por Defecto" />
+  <img src="/images/vfx-pulse.png" alt="VFX Warp Pulse por Defecto" />
   <img src="/images/vfx-arcane.png" alt="VFX Círculo Arcano sin Pack" />
   <img src="/images/vfx-beam.png" alt="VFX Rayo al Cielo" />
   <img src="/images/vfx-portal.png" alt="VFX Portal Dimensional" />

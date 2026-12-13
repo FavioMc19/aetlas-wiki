@@ -44,12 +44,12 @@ features:
 
 ## Showcase
 
-![Aetlas Global 3D Floating Atlas](/images/hero-map.png)
+![Aetlas Global 3D Floating Atlas](/images/atlas-global.png)
 
 <div class="aetlas-grid">
   <img src="/images/island-view-tooltip.png" alt="Island View with Modular Waypoint Tooltip" />
-  <img src="/images/editor-mode.png" alt="Live In-Game Visual Editor" />
-  <img src="/images/warp-lobby.png" alt="Cinematic Warp Animation and Ground VFX" />
+  <img src="/images/studio-settings.png" alt="Native Dialog Studio Settings" />
+  <img src="/images/vfx-arcane.png" alt="Zero-Pack Arcane Circle VFX" />
 </div>
 
 </div>

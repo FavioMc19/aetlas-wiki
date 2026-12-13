@@ -37,7 +37,7 @@ Every change saves immediately and previews live on the floating map.
 
 ## 2. Icon Tab
 
-![Waypoint Studio Icon Tab](/images/studio-wp-icon.png)
+![Waypoint Studio Icon Tab](/images/studio-icon.png)
 
 Switch between three icon types using the top pill bar (**Item**, **Texture**, **Letter**):
 

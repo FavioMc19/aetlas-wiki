@@ -3,7 +3,7 @@
 Aetlas incluye un sistema completo de warps cinemáticos: al teletransportarse con `/aetlas warp` o mediante un waypoint `WARP`, una cámara suave en tercera persona muestra un NPC animado de 6 partes con la skin real del jugador realizando una animación Bedrock sobre un efecto VFX en el suelo, y luego se funde suavemente hacia primera persona.
 
 <div class="aetlas-grid">
-  <img src="/images/warp-lobby.png" alt="Animación Assembly con VFX Warp Pulse" />
+  <img src="/images/warp-cinematic.png" alt="Animación Assembly con VFX Warp Pulse" />
   <img src="/images/warp-mobs.png" alt="Animación Arcane Rise con VFX Arcane Circle" />
 </div>
 

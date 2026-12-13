@@ -3,7 +3,7 @@
 Aetlas includes a full cinematic warp system: when a player teleports via `/aetlas warp` or a `WARP` waypoint action, a smooth third-person spectator camera frames their custom-animated 6-part NPC performing a Bedrock animation over a zero-pack ground VFX effect, then glides seamlessly straight into first-person view.
 
 <div class="aetlas-grid">
-  <img src="/images/warp-lobby.png" alt="Assembly Warp Animation with Warp Pulse VFX" />
+  <img src="/images/warp-cinematic.png" alt="Assembly Warp Animation with Warp Pulse VFX" />
   <img src="/images/warp-mobs.png" alt="Arcane Rise Warp Animation with Arcane Circle VFX" />
 </div>
 

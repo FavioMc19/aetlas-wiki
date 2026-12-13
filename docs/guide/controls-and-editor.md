@@ -31,7 +31,7 @@ You can choose whether players open directly on their current island or in Globa
 
 Switch into Editor Mode anytime with `/aetlas edit [canvas]`. An 8-slot toolbar appears at the bottom of the screen, and pressing **`F`** opens the full **Studio Dialog Menu**.
 
-![Live In-Game Editor Mode](/images/editor-mode.png)
+![Live In-Game Editor Mode](/images/live-editor.png)
 
 ### The 8-Slot Editor Toolbar
 

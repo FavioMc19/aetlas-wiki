@@ -2,7 +2,7 @@
 
 Every waypoint can trigger up to **6 completely independent actions** — one per key — configured visually inside **Waypoint Studio → Keys**.
 
-![Waypoint Studio Keys and Actions Tab](/images/studio-wp-keys.png)
+![Waypoint Studio Keys and Actions Tab](/images/studio-actions.png)
 
 ---
 

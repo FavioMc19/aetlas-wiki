@@ -23,7 +23,7 @@ Pulsa **`F`** en el Modo Editor para abrir el Hub del Canvas. La barra superior 
 
 ## 2. Cielo y Ambiente (`Ajustes`)
 
-![Ajustes de Cielo y Ambiente del Canvas](/images/studio-canvas.png)
+![Ajustes de Cielo y Ambiente del Canvas](/images/studio-settings.png)
 
 | Opción | Clave YAML | Descripción |
 | :--- | :--- | :--- |

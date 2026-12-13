@@ -31,7 +31,7 @@ Puedes elegir si el mapa abre en la isla actual del jugador o en Vista Global de
 
 Entra al Modo Editor con `/aetlas edit [canvas]`. Aparece una barra inferior de 8 herramientas y la tecla **`F`** abre el menú completo **Studio**.
 
-![Modo Editor en Vivo](/images/editor-mode.png)
+![Modo Editor en Vivo](/images/live-editor.png)
 
 ### Las 8 Herramientas de la Barra
 

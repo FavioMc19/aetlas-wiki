@@ -23,7 +23,7 @@ Press **`F`** in Editor Mode to open the Canvas Hub. The top bar switches cleanl
 
 ## 2. Sky & Environment (`Settings`)
 
-![Canvas Sky and Environment Settings](/images/studio-canvas.png)
+![Canvas Sky and Environment Settings](/images/studio-settings.png)
 
 | Option | YAML Key | Description |
 | :--- | :--- | :--- |

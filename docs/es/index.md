@@ -44,12 +44,12 @@ features:
 
 ## Vista Previa
 
-![Mapa Flotante 3D de Aetlas](/images/hero-map.png)
+![Mapa Flotante 3D de Aetlas](/images/atlas-global.png)
 
 <div class="aetlas-grid">
   <img src="/images/island-view-tooltip.png" alt="Vista de Isla con Tooltip Modular" />
-  <img src="/images/editor-mode.png" alt="Editor Visual en Vivo" />
-  <img src="/images/warp-lobby.png" alt="Warp con Cinemática y VFX en el Suelo" />
+  <img src="/images/studio-settings.png" alt="Editor Visual Studio en Diálogos Nativos" />
+  <img src="/images/vfx-arcane.png" alt="Motor VFX sin Resource Pack" />
 </div>
 
 </div>
