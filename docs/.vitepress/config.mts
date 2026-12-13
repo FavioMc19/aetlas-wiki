@@ -33,7 +33,7 @@ export default defineConfig({
     },
     footer: {
       message: 'Aetlas — Interactive 3D Floating Maps, Cinematics & VFX for Minecraft',
-      copyright: 'Developed by Nexarys (favi0ne)'
+      copyright: 'Developed by favi0ne'
     }
   },
 
