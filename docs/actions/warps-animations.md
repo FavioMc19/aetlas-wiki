@@ -24,13 +24,16 @@ Aetlas includes a full cinematic warp system: when a player teleports via `/aetl
 
 ---
 
-## 11 Bundled Animations
+## 14 Bundled Animations
 
 All animations live in `plugins/Aetlas/animations/*.json` and auto-complete in commands and Studio dialogs:
 
 | Animation | Style |
 | :--- | :--- |
 | `assembly` *(default)* | Legs drop from the sky, torso & head land, player glances to each missing arm as both arms rocket in from the sides and knock the body sideways |
+| `shield_parry` | Raises an enchanted shield (`left_arm`) and blocks 3 incoming arrows flying and ricocheting off the shield with body impact recoil |
+| `blade_flourish` | An enchanted diamond sword drops and plants into the ground; player lands, pulls it out, performs a double slash + 360° spin + wrist flourish, and sheaths it |
+| `ender_juggle` | Attempts a flashy Ender Pearl toss, loses track of it, gets bonked on the head, awkwardly catches the bounce with the left hand, and plays it cool |
 | `heroland` | High-altitude superhero three-point ground slam |
 | `arcane_rise` | Magical levitation with glowing float before touching down |
 | `backflip_vault` | Acrobatic mid-air backflip landing |
@@ -54,6 +57,28 @@ Aetlas automatically exports **`plugins/Aetlas/animations/player_example.bbmodel
 2. Create your animation in Blockbench's Animate tab.
 3. Export as **Bedrock Animation (`.animation.json`)** into `plugins/Aetlas/animations/<your_anim>.json`.
 4. Run `/aetlas reload` — your animation immediately appears in `/aetlas setwarp`, `/aetlas warp`, and **Waypoint Studio → Keys → Anim**.
+
+### Bone-Anchored `ItemDisplay` Props (`"items"`)
+
+Any animation JSON can also attach `ItemDisplay` props to any player bone (`right_arm`, `left_arm`, `head`, `body`, `root`) or free `"world"` space — preserving relative position & rotation automatically with full keyframe animation:
+
+```json
+"items": {
+  "sword": {
+    "material": "DIAMOND_SWORD",
+    "bone": "right_arm",
+    "display": "FIXED",
+    "anchor": [-6.0, 12.5, 5.4],
+    "rotation": [90.0, 35.0, 90.0],
+    "scale": [0.85, 0.85, 0.85],
+    "glint": true,
+    "anim_rotation": { "0.0": [0, 0, 0], "1.0": [0, 0, 360] },
+    "anim_scale": { "0.0": [0, 0, 0], "0.2": [1, 1, 1], "3.0": [0, 0, 0] }
+  }
+}
+```
+
+Supports `custom_model_data`, `glint`, `glowing`, `billboard` (`FIXED` or `CENTER` for camera-facing items like pearls), and relative `position` / `anim_rotation` / `anim_scale` keyframes.
 
 ---
 

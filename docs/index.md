@@ -34,7 +34,7 @@ features:
     details: Bind independent actions to LMB, RMB, F, Q, Space, and Ctrl — cinematic warps, FancyWaypoints route markers, console/player commands, chat messages, or Bungee/Velocity server transfers.
   - icon: 🎬
     title: Fast Cinematic Warps & Blockbench Animations
-    details: 11 bundled Bedrock animations plus custom .animation.json and .bbmodel support, prewarmed MineSkin head models for high FPS, and smooth first-person camera handoffs.
+    details: 14 bundled Bedrock animations plus custom .animation.json, bone-anchored ItemDisplay props, and .bbmodel support, prewarmed MineSkin head models for high FPS, and smooth first-person camera handoffs.
   - icon: ✨
     title: Zero-Pack VFX & Seamless Pack Integrations
     details: YAML-driven TextDisplay circles, runes, stars, and sky beams with zero pack textures. Works via built-in HTTP pack host or auto-merges into ItemsAdder, Oraxen, Nexo, and CraftEngine.

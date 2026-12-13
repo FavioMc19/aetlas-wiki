@@ -24,13 +24,16 @@ Aetlas incluye un sistema completo de warps cinemáticos: al teletransportarse c
 
 ---
 
-## Las 11 Animaciones Incluidas
+## Las 14 Animaciones Incluidas
 
 Todas se guardan en `plugins/Aetlas/animations/*.json` y se autocompletan en comandos y diálogos Studio:
 
 | Animación | Estilo |
 | :--- | :--- |
 | `assembly` *(default)* | Caen las piernas y el torso con cabeza, mira hacia los costados buscando sus brazos mientras llegan volando e impactan inclinándolo antes de entrar en cámara |
+| `shield_parry` | Levanta un escudo encantado en el brazo izquierdo y bloquea 3 flechas que llegan volando y rebotan con retroceso de impacto en cuerpo y brazo |
+| `blade_flourish` | Una espada de diamante cae clavada en el suelo; el jugador aterriza, la arranca, ejecuta doble tajo + giro 360° + floritura de muñeca y la enfunda |
+| `ender_juggle` | Intenta un truco lanzando una Ender Pearl, la pierde de vista, le golpea la cabeza, la atrapa en el rebote casi cayéndose y disimula mirando a los lados |
 | `heroland` | Aterrizaje de superhéroe desde las alturas |
 | `arcane_rise` | Levitación arcana flotando antes de posarse en el suelo |
 | `backflip_vault` | Salto mortal acrobático en el aire |
@@ -54,6 +57,28 @@ Al iniciar por primera vez, Aetlas genera **`plugins/Aetlas/animations/player_ex
 2. Crea tu animación en la pestaña **Animate**.
 3. Expórtala como **Bedrock Animation (`.animation.json`)** dentro de `plugins/Aetlas/animations/<tu_anim>.json`.
 4. Ejecuta `/aetlas reload` — aparecerá al instante en `/aetlas setwarp`, `/aetlas warp` y **Studio del Waypoint → Teclas → Anim**.
+
+### Props `ItemDisplay` Anclados a Huesos (`"items"`)
+
+Cualquier JSON de animación puede anclar `ItemDisplay` a cualquier hueso del jugador (`right_arm`, `left_arm`, `head`, `body`, `root`) o en espacio libre `"world"`, manteniendo posición y rotación relativa al hueso con keyframes propios:
+
+```json
+"items": {
+  "sword": {
+    "material": "DIAMOND_SWORD",
+    "bone": "right_arm",
+    "display": "FIXED",
+    "anchor": [-6.0, 12.5, 5.4],
+    "rotation": [90.0, 35.0, 90.0],
+    "scale": [0.85, 0.85, 0.85],
+    "glint": true,
+    "anim_rotation": { "0.0": [0, 0, 0], "1.0": [0, 0, 360] },
+    "anim_scale": { "0.0": [0, 0, 0], "0.2": [1, 1, 1], "3.0": [0, 0, 0] }
+  }
+}
+```
+
+Soporta `custom_model_data`, `glint`, `glowing`, `billboard` (`FIXED` o `CENTER` para ítems que miran al frente sin ponerse de canto) y keyframes relativos de `position`, `anim_rotation` y `anim_scale`.
 
 ---
 

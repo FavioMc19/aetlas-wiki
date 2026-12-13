@@ -34,7 +34,7 @@ features:
     details: Asigna acciones independientes a Click Izq, Click Der, F, Q, Espacio y Ctrl — warps con cinemática, marcar ruta con FancyWaypoints, comandos, mensajes o cambio de servidor proxy.
   - icon: 🎬
     title: Warps con Cinemática y Animaciones Blockbench
-    details: 11 animaciones Bedrock incluidas más soporte para tus propios .animation.json y .bbmodel, modelos con cabezas precalentadas vía MineSkin para altos FPS y transición suave en primera persona.
+    details: 14 animaciones Bedrock incluidas más soporte para .animation.json, props ItemDisplay anclados a huesos y .bbmodel, modelos con cabezas precalentadas vía MineSkin para altos FPS y transición suave en primera persona.
   - icon: ✨
     title: Motor VFX sin Pack e Integración Total
     details: Círculos, runas, estrellas y rayos creados con TextDisplay puros desde YAML. Usa servidor HTTP propio o se integra automáticamente con ItemsAdder, Oraxen, Nexo y CraftEngine.
