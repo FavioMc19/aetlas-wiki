@@ -4,52 +4,52 @@ layout: home
 hero:
   name: Aetlas
   text: Mapas Flotantes 3D, Cinemáticas y VFX
-  tagline: Renderiza regiones reales de tu mundo en islas flotantes 3D, diseña waypoints desde un editor nativo Studio, muestra jugadores en vivo y teletransporta con animaciones Bedrock y VFX sin resource pack.
+  tagline: Renderiza construcciones reales de Minecraft en islas 3D flotantes, arma canvas multi-isla desde un editor visual en vivo, asigna acciones por tecla y viaja con animaciones Bedrock y VFX sin pack.
   image:
     src: /images/logo.png
-    alt: Logo de Aetlas Isla Flotante 3D
+    alt: Logo de Aetlas
   actions:
     - theme: brand
-      text: Empezar Ahora
-      link: /es/guide/installation
+      text: Cómo Comenzar
+      link: /es/guide/getting-started
     - theme: alt
-      text: Guía Rápida (5 min)
-      link: /es/guide/quickstart
+      text: Acciones de Waypoints
+      link: /es/actions/waypoint-actions
     - theme: alt
       text: Read in English
       link: /
 
 features:
   - icon: 🗺️
-    title: Islas Flotantes 3D con Path-Tracing
-    details: Escanea cualquier zona del mundo y renderízala en islas 3D aéreas, isométricas o cenitales con sombras reales, oclusión ambiental, borde luminoso al pasar el cursor y variante bloqueada en blanco y negro.
+    title: Islas 3D con Path-Tracing y Canvas Multi-Zona
+    details: Renderiza cualquier construcción con sombras reales, corte de profundidad (full, water, fixed), borde hover y variante bloqueada en B/N. Combina varias islas en un mismo canvas.
+  - icon: 🧭
+    title: Vista Global ↔ Vista de Isla y Mouse + WASD
+    details: Abre viendo todas las islas o enfocado en la isla actual del jugador. Muévete con ratón o WASD, entra con click o scroll y decide qué waypoints y textos se ven en vista global.
   - icon: 🎨
-    title: Editor Visual Studio In-Game
-    details: Arma canvas multi-zona directamente dentro del mapa. Mueve, escala y rota islas en vivo, configura waypoints con menús Dialog personalizados, selector de color visual y acciones por tecla sin tocar YAML.
-  - icon: 📍
-    title: Cabezas de Jugadores en Vivo
-    details: Proyección 3D→2D exacta que ubica a cada jugador sobre el bloque real donde está parado, con marco ajustado, nametag compacto y toggle individual por isla para administradores.
+    title: Editor Visual Studio en Diálogos Nativos
+    details: Configura cielo, nubes, cámara, islas, waypoints, iconos, tooltips modulares y textos flotantes en vivo usando los diálogos nativos de Minecraft 1.21.6+, sin tocar YAML.
+  - icon: ⚡
+    title: Acciones Modulares en 6 Teclas
+    details: Asigna acciones independientes a Click Izq, Click Der, F, Q, Espacio y Ctrl — warps con cinemática, marcar ruta con FancyWaypoints, comandos, mensajes o cambio de servidor proxy.
   - icon: 🎬
-    title: Warps con Cinemática y Blockbench
-    details: 11 animaciones Bedrock incluidas + soporte para tus propios .animation.json y .bbmodel, optimización con cabezas vía MineSkin para altos FPS y transición suave a primera persona.
+    title: Warps con Cinemática y Animaciones Blockbench
+    details: 11 animaciones Bedrock incluidas más soporte para tus propios .animation.json y .bbmodel, modelos con cabezas precalentadas vía MineSkin para altos FPS y transición suave en primera persona.
   - icon: ✨
-    title: Motor VFX sin Resource Pack
-    details: Círculos, estrellas, runas y pilares de luz hechos 100% con paquetes TextDisplay configurables en YAML, sin partículas ni texturas extra. Integrado directo con warps y comandos.
-  - icon: 🧩
-    title: Integración Nativa de Packs y Plugins
-    details: Funciona solo con su servidor HTTP integrado o se fusiona sin conflictos con ItemsAdder, Oraxen, Nexo y CraftEngine. Hooks opcionales para FancyWaypoints y PlaceholderAPI.
+    title: Motor VFX sin Pack e Integración Total
+    details: Círculos, runas, estrellas y rayos creados con TextDisplay puros desde YAML. Usa servidor HTTP propio o se integra automáticamente con ItemsAdder, Oraxen, Nexo y CraftEngine.
 ---
 
 <div class="vp-doc" style="max-width: 1024px; margin: 28px auto 0; padding: 0 24px;">
 
-## Pensado para Servidores Minecraft Modernos
+## Vista Previa
 
-![Vista del Mapa Flotante 3D de Aetlas](/images/hero-map.png)
+![Mapa Flotante 3D de Aetlas](/images/hero-map.png)
 
 <div class="aetlas-grid">
-  <img src="/images/studio-canvas.png" alt="Menú Dialog Studio de Aetlas" />
-  <img src="/images/warp-anim.png" alt="Cinemática de Warp y VFX en el suelo" />
-  <img src="/images/vfx-arcane.png" alt="Círculo Arcano VFX sin Resource Pack" />
+  <img src="/images/island-view-tooltip.png" alt="Vista de Isla con Tooltip Modular" />
+  <img src="/images/editor-mode.png" alt="Editor Visual en Vivo" />
+  <img src="/images/warp-lobby.png" alt="Warp con Cinemática y VFX en el Suelo" />
 </div>
 
 </div>

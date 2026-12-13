@@ -32,7 +32,7 @@ export default defineConfig({
       }
     },
     footer: {
-      message: 'Aetlas — Interactive 3D Floating Atlas, Cinematics & VFX for Minecraft',
+      message: 'Aetlas — Interactive 3D Floating Maps, Cinematics & VFX for Minecraft',
       copyright: 'Developed by Nexarys (favi0ne)'
     }
   },
@@ -42,45 +42,44 @@ export default defineConfig({
       label: 'English',
       lang: 'en-US',
       title: 'Aetlas Wiki',
-      description: 'Official documentation for Aetlas — Interactive 3D path-traced floating maps, visual Studio editor, cinematic warps, and zero-pack VFX for Minecraft.',
+      description: 'Official documentation for Aetlas — Interactive 3D floating maps, Studio editor, modular tooltips, actions, cinematic warps, and zero-pack VFX.',
       themeConfig: {
         nav: [
-          { text: 'Guide', link: '/guide/installation' },
-          { text: 'Features', link: '/features/islands-and-canvases' },
-          { text: 'Cinematics & VFX', link: '/cinematics/warps-and-animations' },
-          { text: 'Configuration', link: '/config/configuration' }
+          { text: 'Getting Started', link: '/guide/getting-started' },
+          { text: 'Configuration', link: '/config/canvas' },
+          { text: 'Actions', link: '/actions/waypoint-actions' },
+          { text: 'Integrations', link: '/integrations/packs-and-hooks' }
         ],
         sidebar: [
           {
             text: 'Getting Started',
             items: [
-              { text: 'Installation & Requirements', link: '/guide/installation' },
-              { text: 'Quickstart (5 Minutes)', link: '/guide/quickstart' },
+              { text: 'How to Get Started', link: '/guide/getting-started' },
+              { text: 'Controls & Live Editor', link: '/guide/controls-and-editor' },
               { text: 'Commands & Permissions', link: '/guide/commands' }
             ]
           },
           {
-            text: '3D Maps & Editor',
+            text: 'Configuration',
             items: [
-              { text: '3D Islands & Canvases', link: '/features/islands-and-canvases' },
-              { text: 'In-Game Studio Editor & Controls', link: '/features/editor-and-controls' },
-              { text: 'Waypoints, Tooltips & Actions', link: '/features/waypoints-and-tooltips' },
-              { text: 'Live Player Head Markers', link: '/features/player-markers' }
+              { text: 'Canvas Configuration', link: '/config/canvas' },
+              { text: 'Island Configuration', link: '/config/islands' },
+              { text: 'Waypoint Configuration', link: '/config/waypoints' },
+              { text: 'Floating Text Configuration', link: '/config/texts' }
             ]
           },
           {
-            text: 'Cinematics & VFX',
+            text: 'Actions & Cinematics',
             items: [
-              { text: 'Cinematic Warps & Animations', link: '/cinematics/warps-and-animations' },
-              { text: 'Zero-Pack VFX Engine', link: '/cinematics/vfx-engine' }
+              { text: 'Waypoint Actions', link: '/actions/waypoint-actions' },
+              { text: 'Cinematic Warps & Animations', link: '/actions/warps-animations' },
+              { text: 'Zero-Pack VFX Engine', link: '/actions/vfx-engine' }
             ]
           },
           {
-            text: 'Configuration & Integrations',
+            text: 'Integrations',
             items: [
-              { text: 'Configuration & Languages', link: '/config/configuration' },
-              { text: 'Resource Pack Providers', link: '/config/resource-packs' },
-              { text: 'Hooks, Networks & FAQ', link: '/config/integrations' }
+              { text: 'Resource Packs & Hooks', link: '/integrations/packs-and-hooks' }
             ]
           }
         ],
@@ -94,45 +93,44 @@ export default defineConfig({
       label: 'Español',
       lang: 'es-ES',
       title: 'Wiki de Aetlas',
-      description: 'Documentación oficial de Aetlas — Mapas flotantes 3D interactivos con path-tracing, editor visual Studio, warps con cinemática y motor VFX sin resource pack.',
+      description: 'Documentación oficial de Aetlas — Mapas flotantes 3D interactivos, editor Studio, tooltips modulares, acciones, warps con cinemática y motor VFX sin pack.',
       themeConfig: {
         nav: [
-          { text: 'Guía', link: '/es/guide/installation' },
-          { text: 'Funciones', link: '/es/features/islands-and-canvases' },
-          { text: 'Cinemáticas y VFX', link: '/es/cinematics/warps-and-animations' },
-          { text: 'Configuración', link: '/es/config/configuration' }
+          { text: 'Cómo Comenzar', link: '/es/guide/getting-started' },
+          { text: 'Configuración', link: '/es/config/canvas' },
+          { text: 'Acciones', link: '/es/actions/waypoint-actions' },
+          { text: 'Integraciones', link: '/es/integrations/packs-and-hooks' }
         ],
         sidebar: [
           {
             text: 'Primeros Pasos',
             items: [
-              { text: 'Instalación y Requisitos', link: '/es/guide/installation' },
-              { text: 'Guía Rápida (5 Minutos)', link: '/es/guide/quickstart' },
+              { text: 'Cómo Comenzar', link: '/es/guide/getting-started' },
+              { text: 'Controles y Editor en Vivo', link: '/es/guide/controls-and-editor' },
               { text: 'Comandos y Permisos', link: '/es/guide/commands' }
             ]
           },
           {
-            text: 'Mapas 3D y Editor',
+            text: 'Configuración',
             items: [
-              { text: 'Islas 3D y Canvas Multi-Zona', link: '/es/features/islands-and-canvases' },
-              { text: 'Editor Studio y Controles', link: '/es/features/editor-and-controls' },
-              { text: 'Waypoints, Tooltips y Acciones', link: '/es/features/waypoints-and-tooltips' },
-              { text: 'Marcadores de Jugadores en Vivo', link: '/es/features/player-markers' }
+              { text: 'Configurar el Canvas', link: '/es/config/canvas' },
+              { text: 'Configurar una Isla', link: '/es/config/islands' },
+              { text: 'Configurar un Waypoint', link: '/es/config/waypoints' },
+              { text: 'Configurar Textos Flotantes', link: '/es/config/texts' }
             ]
           },
           {
-            text: 'Cinemáticas y VFX',
+            text: 'Acciones y Cinemáticas',
             items: [
-              { text: 'Warps con Cinemática y Animaciones', link: '/es/cinematics/warps-and-animations' },
-              { text: 'Motor VFX sin Resource Pack', link: '/es/cinematics/vfx-engine' }
+              { text: 'Acciones de Waypoints', link: '/es/actions/waypoint-actions' },
+              { text: 'Warps con Cinemática y Animaciones', link: '/es/actions/warps-animations' },
+              { text: 'Motor VFX sin Resource Pack', link: '/es/actions/vfx-engine' }
             ]
           },
           {
-            text: 'Configuración e Integraciones',
+            text: 'Integraciones',
             items: [
-              { text: 'Configuración e Idiomas', link: '/es/config/configuration' },
-              { text: 'Proveedores de Resource Pack', link: '/es/config/resource-packs' },
-              { text: 'Hooks, Networks y FAQ', link: '/es/config/integrations' }
+              { text: 'Resource Packs y Hooks', link: '/es/integrations/packs-and-hooks' }
             ]
           }
         ],

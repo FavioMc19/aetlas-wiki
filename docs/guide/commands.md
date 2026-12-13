@@ -1,97 +1,79 @@
 # Commands & Permissions
 
-Main command: `/aetlas` (aliases: `/atlas`, `/mapa`).  
-Running `/aetlas` with no arguments toggles the default map for players with `aetlas.open`. Every subcommand supports permission-filtered TAB completion (including canvas names, island names, warps, animations, VFX effects, and render flags).
+Root command: `/aetlas` — aliases: **`/atlas`**, **`/mapa`**.
 
-## General & Map Viewing
+All commands include full **live Tab Completion** for subcommands, rendered island names, canvas IDs, waypoint IDs, saved warps, animation names, VFX presets, flags, and online players (filtered by the sender's permissions).
 
-| Command | Description | Permission |
-| :--- | :--- | :--- |
-| `/aetlas` | Toggle the default atlas map | `aetlas.open` |
-| `/aetlas open [canvas] [player]` | Open a canvas in player mode (other player requires admin) | `aetlas.open` |
-| `/aetlas close [player]` | Close the active map session | `aetlas.open` |
-| `/aetlas edit [canvas]` | Open a canvas in editor mode; if already editing, opens Canvas Hub | `aetlas.edit` |
-| `/aetlas give [player] [canvas]` | Give the clickable Aetlas map item | `aetlas.give` |
-| `/aetlas reload` | Reload config, messages, maps, canvases, warps, animations, and VFX | `aetlas.reload` |
+---
 
-## Islands (`/aetlas island`)
+## Commands
 
-Aliases: `isla`, `islands`.
+### Map & Navigation
 
 | Command | Description | Permission |
 | :--- | :--- | :--- |
-| `/aetlas island pos1` | Set selection corner 1 at your current X/Y/Z block | `aetlas.generate` |
-| `/aetlas island pos2` | Set selection corner 2 at your current X/Y/Z block | `aetlas.generate` |
-| `/aetlas island create <name> [options...]` | Render the selected cuboid into a 3D island and save its projection | `aetlas.generate` |
-| `/aetlas island list` | List all rendered 3D islands with world and tile counts | `aetlas.admin` |
-| `/aetlas island info <island>` | Inspect world, cuboid bounds, resolution, grid, and 3D projection | `aetlas.admin` |
-| `/aetlas island delete <island>` | Delete a rendered island, remove its tiles, and rebuild the pack | `aetlas.admin` |
+| `/aetlas` | Toggle the default canvas map | `aetlas.open` |
+| `/aetlas open [canvas] [player]` | Open a canvas in Player Mode | `aetlas.open` *(other player: `aetlas.admin`)* |
+| `/aetlas close [player]` | Close the active map session | `aetlas.open` *(other player: `aetlas.admin`)* |
+| `/aetlas give [player] [canvas]` | Give the custom interactive map item | `aetlas.give` |
 
-### `island create` Optional Flags
-
-All flags can be combined in any order after `<name>`:
-
-| Flag | Example | Description |
-| :--- | :--- | :--- |
-| `auto` or `<cols>x<rows>` | `2x2`, `3x3`, `auto` | Tile grid layout (auto picks optimal resolution) |
-| `cam=<mode>` | `cam=aerial`, `cam=iso`, `cam=top` | Camera preset (`aerial`, `iso`, `top`, `flat`) |
-| `yaw=`, `pitch=`, `fov=` | `yaw=35 pitch=48 fov=24` | Custom camera angles (overrides preset) |
-| `spp=<1..128>` | `spp=24` | Path-tracing samples per pixel (higher = smoother lighting) |
-| `ppb=<n>` | `ppb=8` | Pixels per block |
-| `depth=<mode>` | `depth=fixed:6`, `depth=water`, `depth=water:63`, `depth=full` | Vertical slice depth below surface |
-| `world=`, `x1=`, `y1=`, `z1=`, `x2=`, `y2=`, `z2=` | `world=world x1=-50 z1=-50 x2=50 z2=50` | Console-friendly explicit coordinates |
-
-## Canvases (`/aetlas canvas`)
-
-Alias: `atlas`.
+### Islands (3D Regions)
 
 | Command | Description | Permission |
 | :--- | :--- | :--- |
-| `/aetlas canvas create <name> [initialIsland]` | Create a new multi-zone canvas (optionally pre-populated with an island) and open the editor | `aetlas.edit` |
-| `/aetlas canvas list` | List all canvases with zone and waypoint counts | `aetlas.edit` |
-| `/aetlas canvas delete <name>` | Delete a canvas file (does not delete rendered islands) | `aetlas.edit` |
+| `/aetlas island pos1` | Set selection corner 1 at your block position | `aetlas.generate` |
+| `/aetlas island pos2` | Set selection corner 2 at your block position | `aetlas.generate` |
+| `/aetlas island create <name> [grid] [flags...]` | Render a 3D island (`auto`/`2x2`, `cam=top\|aerial\|iso`, `depth=full\|water\|fixed:6`, `spp=24`, `ppb=8`, `yaw=`, `pitch=`, `world=`, `x1=`..`z2=`) | `aetlas.generate` |
+| `/aetlas island list` | List all rendered 3D islands | `aetlas.admin` |
+| `/aetlas island info <name>` | Inspect grid size, world, cuboid bounds, and camera settings | `aetlas.admin` |
+| `/aetlas island delete <name>` | Permanently delete a rendered 3D island | `aetlas.admin` |
 
-## Waypoints (`/aetlas wp`)
-
-Alias: `waypoint`. Must be executed while inside an open map session.
-
-| Command | Description | Permission |
-| :--- | :--- | :--- |
-| `/aetlas wp` | Open the Waypoints list dialog | `aetlas.edit` |
-| `/aetlas wp add [id]` | Place a default waypoint at your cursor and open its Studio dialog | `aetlas.edit` |
-| `/aetlas wp edit [id]` | Open the Studio dialog for the hovered/active or named waypoint | `aetlas.edit` |
-
-## Cinematic Warps & VFX
+### Canvases, Live Editor & Waypoints
 
 | Command | Description | Permission |
 | :--- | :--- | :--- |
-| `/aetlas setwarp <name> [animation] [vfx]` | Save a warp at your current location with animation and ground VFX | `aetlas.setwarp` / `aetlas.edit` |
-| `/aetlas warp <name> [player\|anim] [anim\|vfx] [vfx]` | Warp with cinematic animation & VFX (override anim/VFX for testing) | `aetlas.warp` |
-| `/aetlas delwarp <name>` | Delete a saved warp (alias: `removewarp`) | `aetlas.setwarp` / `aetlas.edit` |
+| `/aetlas canvas create <id> [initialIsland]` | Create a new canvas (empty or pre-loaded with an island) and open Editor Mode | `aetlas.edit` |
+| `/aetlas canvas list` | List all canvases with island and waypoint counts | `aetlas.edit` |
+| `/aetlas canvas delete <id>` | Delete a canvas file | `aetlas.edit` |
+| `/aetlas edit [canvas]` | Open a canvas in Live Editor Mode (run again inside the map to open Studio Hub) | `aetlas.edit` |
+| `/aetlas wp add [id]` | *(Inside map)* Create a waypoint at your cursor and open its Studio dialog | `aetlas.edit` |
+| `/aetlas wp edit [id]` | *(Inside map)* Edit the hovered/named waypoint, or open the waypoints list | `aetlas.edit` |
+
+### Warps & VFX
+
+| Command | Description | Permission |
+| :--- | :--- | :--- |
+| `/aetlas setwarp <name> [anim] [vfx]` | Save a warp at your exact position and facing direction | `aetlas.setwarp` or `aetlas.edit` |
+| `/aetlas warp <name> [player\|anim] [anim\|vfx] [vfx]` | Teleport with cinematic animation and ground VFX | `aetlas.warp` |
+| `/aetlas delwarp <name>` | Delete a saved warp | `aetlas.setwarp` or `aetlas.edit` |
 | `/aetlas warps` | List all saved warps with coordinates, animation, and VFX | `aetlas.warp` |
-| `/aetlas vfx play <effect> [scale]` | Preview a zero-pack VFX effect at your feet (`scale`: `0.2`–`4.0`) | `aetlas.setwarp` / `aetlas.edit` |
-| `/aetlas vfx list` | List loaded VFX presets with duration and TextDisplay count | `aetlas.setwarp` / `aetlas.edit` |
-| `/aetlas vfx stop` | Stop all currently active VFX effects | `aetlas.setwarp` / `aetlas.edit` |
+| `/aetlas vfx play <effect> [scale]` | Preview a zero-pack VFX effect at your feet (`0.2`–`4.0`) | `aetlas.setwarp` or `aetlas.edit` |
+| `/aetlas vfx stop` | Stop all active VFX instances | `aetlas.setwarp` or `aetlas.edit` |
+| `/aetlas vfx list` | List all effects loaded from `plugins/Aetlas/effects/` | `aetlas.setwarp` or `aetlas.edit` |
 
-## Resource Pack (`/aetlas pack`)
+### Resource Pack & Reload
 
 | Command | Description | Permission |
 | :--- | :--- | :--- |
-| `/aetlas pack status` | Show active provider, HTTP host URL / integration status, and pack size | `aetlas.admin` |
-| `/aetlas pack rebuild` | Rebuild Aetlas pack assets and sync with active pack plugin if present | `aetlas.admin` |
-| `/aetlas pack sync` | Force-sync Aetlas assets into ItemsAdder / Oraxen / Nexo / CraftEngine | `aetlas.admin` |
-| `/aetlas pack send [player]` | Re-send the resource pack to yourself or another online player | `aetlas.admin` |
+| `/aetlas pack status` | Show the active pack provider, URL/integration, and sync state | `aetlas.admin` |
+| `/aetlas pack rebuild` | Rebuild pack tiles, Studio sprites, and custom PNG icons | `aetlas.admin` |
+| `/aetlas pack sync` | Force-sync assets to ItemsAdder / Oraxen / Nexo / CraftEngine | `aetlas.admin` |
+| `/aetlas pack send [player]` | Push the built-in pack to one player or everyone online | `aetlas.admin` |
+| `/aetlas reload` | Hot-reload `config.yml`, language files, canvases, animations, and VFX | `aetlas.reload` |
 
-## Permissions Reference
+---
+
+## Permissions
 
 | Permission | Default | Grants |
-| :--- | :--- | :--- |
-| `aetlas.admin` | `op` | Full access to every command and feature |
-| `aetlas.use` | `true` | Open maps using triggers (<kbd>L</kbd> key, <kbd>Shift</kbd>+<kbd>F</kbd>, map item) |
+| :--- | :---: | :--- |
+| `aetlas.admin` | `op` | Full access to every command, subcommand, and bypass |
+| `aetlas.use` | `true` | Open the map using triggers (`L`, `Shift+F`, or map item) |
 | `aetlas.open` | `true` | Use `/aetlas`, `/aetlas open`, and `/aetlas close` |
 | `aetlas.warp` | `true` | Use `/aetlas warp` and `/aetlas warps` |
-| `aetlas.generate` | `op` | Use `/aetlas island pos1`, `pos2`, and `create` |
-| `aetlas.edit` | `op` | Create/edit canvases, zones, waypoints, texts, and warps |
+| `aetlas.edit` | `op` | Create/delete canvases, use Editor Mode, Studio dialogs, waypoints, and warps |
+| `aetlas.generate` | `op` | Select `pos1`/`pos2` and render 3D islands |
 | `aetlas.setwarp` | `op` | Create/delete warps and preview VFX effects |
-| `aetlas.give` | `op` | Give the Aetlas map item via `/aetlas give` |
-| `aetlas.reload` | `op` | Reload plugin configuration via `/aetlas reload` |
+| `aetlas.give` | `op` | Give the interactive Aetlas map item |
+| `aetlas.reload` | `op` | Run `/aetlas reload` |
+| *(custom)* | — | Any custom node assigned to an **Island** or **Waypoint** locks that element (rendered in B&W) for players without it |
